@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-logo">PURPLEPULSE</div>
+            <div class="loading-particles"></div>
+            <div class="loading-progress">
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Particle Background -->
+    <div class="particle-container" id="particleContainer">
+        <canvas id="particleCanvas"></canvas>
+    </div>
+
+    <!-- Morphing Background Shapes -->
+    <div class="bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home" class="logo-link" id="morphingLogo">
+                    <div class="logo-morph">
+                        <span class="logo-text">PURPLEPULSE</span>
+                        <div class="logo-shapes">
+                            <div class="logo-shape"></div>
+                            <div class="logo-shape"></div>
+                            <div class="logo-shape"></div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link magnetic-element">
+                        <span class="link-text">Home</span>
+                        <div class="link-bg"></div>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link magnetic-element">
+                        <span class="link-text">About</span>
+                        <div class="link-bg"></div>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link magnetic-element">
+                        <span class="link-text">Services</span>
+                        <div class="link-bg"></div>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portfolio" class="nav-link magnetic-element">
+                        <span class="link-text">Portfolio</span>
+                        <div class="link-bg"></div>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link magnetic-element">
+                        <span class="link-text">Contact</span>
+                        <div class="link-bg"></div>
+                    </a>
+                </li>
+            </ul>
+            
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-animation"></div>
+            <div class="hero-content">
+                <div class="hero-text-reveal">
+                    <h1 class="split-text" data-text="Experience the Magic">Experience the Magic</h1>
+                    <h1 class="split-text glitch-text" data-text="of Purple Dreams Pro">of Purple Dreams Pro</h1>
+                </div>
+                <p class="hero-subtitle fade-in-up">Immerse yourself in cutting-edge animations, particle effects, and morphing elements that push the boundaries of web design.</p>
+                <div class="hero-cta">
+                    <a href="#about" class="cta-button magnetic-element">
+                        <span class="btn-text">Discover Magic</span>
+                        <div class="btn-particles"></div>
+                        <div class="btn-ripple"></div>
+                    </a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-arrow">
+                    <div class="scroll-line"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="reveal-text">About Our Ultra Vision</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="section-content">
+                    <div class="content-grid">
+                        <div class="content-item fade-in-left">
+                            <div class="content-icon">
+                                <div class="icon-morph"></div>
+                            </div>
+                            <h3>Advanced Animations</h3>
+                            <p>We push the boundaries of web animation with particle systems, morphing elements, and physics-based effects that create truly immersive experiences.</p>
+                        </div>
+                        <div class="content-item fade-in-up">
+                            <div class="content-icon">
+                                <div class="icon-morph"></div>
+                            </div>
+                            <h3>Performance First</h3>
+                            <p>Every animation is optimized for 60fps performance using requestAnimationFrame, GPU acceleration, and efficient memory management.</p>
+                        </div>
+                        <div class="content-item fade-in-right">
+                            <div class="content-icon">
+                                <div class="icon-morph"></div>
+                            </div>
+                            <h3>Cutting Edge Tech</h3>
+                            <p>We utilize the latest web technologies including CSS transforms, WebGL particles, and advanced easing functions for professional results.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="reveal-text">Professional Services</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card magnetic-element" data-tilt>
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="service-icon">
+                                <div class="icon-particles"></div>
+                            </div>
+                            <h3>Particle Systems</h3>
+                            <p>Advanced particle effects with physics simulation, collision detection, and interactive mouse responses.</p>
+                        </div>
+                    </div>
+                    <div class="service-card magnetic-element" data-tilt>
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="service-icon">
+                                <div class="icon-particles"></div>
+                            </div>
+                            <h3>Morphing Elements</h3>
+                            <p>Fluid shape transformations using CSS clip-path and SVG morphing for seamless state transitions.</p>
+                        </div>
+                    </div>
+                    <div class="service-card magnetic-element" data-tilt>
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="service-icon">
+                                <div class="icon-particles"></div>
+                            </div>
+                            <h3>Timeline Animations</h3>
+                            <p>GSAP-style timeline animations with scroll triggers, staggered effects, and elastic easing functions.</p>
+                        </div>
+                    </div>
+                    <div class="service-card magnetic-element" data-tilt>
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="service-icon">
+                                <div class="icon-particles"></div>
+                            </div>
+                            <h3>Interactive Magic</h3>
+                            <p>Magnetic hover effects, glitch animations, and physics-based spring interactions for engaging UX.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="reveal-text">Amazing Portfolio</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item magnetic-element" data-parallax>
+                        <div class="portfolio-bg"></div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-number">01</div>
+                            <h4>Particle Universe</h4>
+                            <p>Interactive particle system with 10,000+ elements, real-time physics, and WebGL acceleration for smooth 60fps performance.</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">WebGL</span>
+                                <span class="tech-tag">Physics</span>
+                                <span class="tech-tag">Particles</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item magnetic-element" data-parallax>
+                        <div class="portfolio-bg"></div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-number">02</div>
+                            <h4>Morphing Reality</h4>
+                            <p>Advanced shape morphing with fluid transitions, timeline-based animations, and dynamic color transformations.</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">CSS Morph</span>
+                                <span class="tech-tag">Timeline</span>
+                                <span class="tech-tag">Fluid</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item magnetic-element" data-parallax>
+                        <div class="portfolio-bg"></div>
+                        <div class="portfolio-content">
+                            <div class="portfolio-number">03</div>
+                            <h4>Neural Interface</h4>
+                            <p>AI-powered animation system that responds to user behavior with machine learning-driven particle effects.</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">AI</span>
+                                <span class="tech-tag">Neural</span>
+                                <span class="tech-tag">Adaptive</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="reveal-text">Contact Me..!!</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-form-wrapper">
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <input type="text" class="form-input magical-input" placeholder="Your Name" required>
+                                <div class="input-glow"></div>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" class="form-input magical-input" placeholder="Your Email" required>
+                                <div class="input-glow"></div>
+                            </div>
+                            <div class="form-group">
+                                <textarea class="form-input magical-input" placeholder="Your Message" rows="5" required></textarea>
+                                <div class="input-glow"></div>
+                            </div>
+                            <button type="submit" class="submit-btn magnetic-element">
+                                <span class="btn-text">Send Magic</span>
+                                <div class="btn-particles"></div>
+                            </button>
+                        </form>
+                    </div>
+                    <div class="contact-info">
+                        <div class="contact-item fade-in-up">
+                            <div class="contact-icon">
+                                <div class="icon-morph"></div>
+                            </div>
+                            <h4>Email</h4>
+                            <p>shreyadhaytonde23@gmail.com</p>
+                        </div>
+                        <div class="contact-item fade-in-up">
+                            <div class="contact-icon">
+                                <div class="icon-morph"></div>
+                            </div>
+                            <h4>Phone</h4>
+                            <p>91+ (555) (555) </p>
+                        </div>
+                        <div class="contact-item fade-in-up">
+                            <div class="contact-icon">
+                                <div class="icon-morph"></div>
+                            </div>
+                            <h4>Address</h4>
+                            <p>Pune<br>Maharashtra, 413130</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Cursor Trail -->
+    <div class="cursor-trail" id="cursorTrail"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
